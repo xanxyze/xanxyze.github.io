@@ -25,10 +25,14 @@ a starter gif is included. to swap it:
 
 ### good to know
 
-there’s no image picker in settings (yet...actually there might not ever be), so gifs are swapped with ifile. updating the package won’t overwrite a gif you’ve already added.
+there’s no image picker in settings (yet...actually there might not ever be), so gifs are swapped with ifile. updating the package won’t overwrite a gif you’ve already added. 
+
+### regarding support
+
+because this tweak relies on winterboard, which allows html wallpaper mods on ios 2-7 – ios 6 may not be the only version this works on. obvioisly, ios 8+ is not supported.
 
 [![back to @xanxyze](https://img.shields.io/badge/back_to_@xanxyze-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://xanxyze.github.io/)
 
 <p align="center">
-  <sub>© <script>document.currentScript.insertAdjacentText('beforebegin', new Date().getFullYear());</script> amin. all rights reserved.</sub>
+  <sub>© 2026. all rights reserved.</sub>
 </p>
