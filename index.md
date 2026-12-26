@@ -27,6 +27,5 @@ legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on 
 
 <p align="center">
   <strong>@xanxyze</strong><br>
-  <sub>© 2026 amin. all rights reserved.<br>
-  the content in this repository may not be copied or used without permission.</sub>
+  <sub>© 2026 amin. all rights reserved.</sub>
 </p>
