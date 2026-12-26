@@ -17,7 +17,7 @@ get gifs on your lock screen with this .deb tweak
 
 ### use your own gif
 
-a starter gif is included. to swap it:
+a placeholder gif is included. to swap it:
 
 1. in ifile, go to `/Library/Themes/LSGif.theme/`
 2. replace `placeholder.gif` with your gif, keeping the same name
