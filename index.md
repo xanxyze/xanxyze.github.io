@@ -1,4 +1,4 @@
-### :)
+### 👀
 legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on routinehub
 
 # latest project
