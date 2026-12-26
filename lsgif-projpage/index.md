@@ -34,5 +34,5 @@ because this tweak relies on winterboard, which allows html wallpaper mods on io
 [![back to @xanxyze](https://img.shields.io/badge/back_to_@xanxyze-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://xanxyze.github.io/)
 
 <p align="center">
-  <sub>© 2026. all rights reserved.</sub>
+  <sub>© 2026 amin. all rights reserved.</sub>
 </p>
