@@ -1,12 +1,11 @@
-# @xanxyze
+### @xanxyze
+legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on routinehub
 
----
-
-## Latest Project
+# Latest Project
 
 [![LSGif for iOS 6](https://img.shields.io/badge/LSGif_for_iOS_6-FF1493?style=for-the-badge)](https://xanxyze.github.io/lsgif-projpage)
 
-*Coming soon…*
+*Get gifs on your lockscreen with this .deb tweak…coming soon! (Requires Winterboard)*
 
 ---
 
