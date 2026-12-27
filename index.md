@@ -15,6 +15,13 @@ legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on 
 
 *all-in-one ai hub (requires chatgpt)*
 
+## platforms
+
+[![github](https://img.shields.io/badge/github-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://github.com/xanxyze)
+[![routinehub](https://img.shields.io/badge/routinehub-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://routinehub.co/user/xanxyze)
+[![tiktok](https://img.shields.io/badge/tiktok-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tiktok&logoColor=white)](https://www.tiktok.com/@xanxyze)
+[![reddit](https://img.shields.io/badge/reddit-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=reddit&logoColor=white)](https://www.reddit.com/user/xanxyze)
+
 ## currently learning
 
 [![swift](https://img.shields.io/badge/swift-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=swift&logoColor=white)](https://xanxyze.github.io/)
@@ -26,13 +33,6 @@ legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on 
 
 [![machine learning / tensorflow](https://img.shields.io/badge/machine_learning_%2F_tensorflow-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tensorflow&logoColor=white)](https://xanxyze.github.io/)
 [![shortcuts stuff](https://img.shields.io/badge/shortcuts_stuff-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://xanxyze.github.io/)
-
-## platforms
-
-[![github](https://img.shields.io/badge/github-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://github.com/xanxyze)
-[![routinehub](https://img.shields.io/badge/routinehub-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://routinehub.co/user/xanxyze)
-[![tiktok](https://img.shields.io/badge/tiktok-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tiktok&logoColor=white)](https://www.tiktok.com/@xanxyze)
-[![reddit](https://img.shields.io/badge/reddit-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=reddit&logoColor=white)](https://www.reddit.com/user/xanxyze)
 
 <p align="center">
   <strong>@xanxyze</strong><br>
