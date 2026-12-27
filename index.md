@@ -3,15 +3,15 @@ legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on 
 
 # projects
 
-[![lsgif for ios 6](https://img.shields.io/badge/lsgif_for_ios_6-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif) <sub>// legacy ios</sub>
+[![lsgif for ios 6](https://img.shields.io/badge/lsgif_for_ios_6-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif) <sub><b>LEGACY IOS</b></sub>
 
 *get gifs on your lock screen with this .deb theme (requires winterboard)*
 
-[![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://routinehub.co/shortcut/20453/) <sub>// shortcuts</sub>
+[![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://routinehub.co/shortcut/20453/) <sub><b>SHORTCUTS</b></sub>
 
 *block sideloaded app revocations*
 
-[![askgpt](https://img.shields.io/badge/askgpt-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://routinehub.co/shortcut/20473/) <sub>// shortcuts</sub>
+[![askgpt](https://img.shields.io/badge/askgpt-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://routinehub.co/shortcut/20473/) <sub><b>SHORTCUTS</b></sub>
 
 *all-in-one ai hub (requires chatgpt)*
 
