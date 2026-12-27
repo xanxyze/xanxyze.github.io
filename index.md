@@ -5,7 +5,7 @@ legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on 
 
 [![lsgif for ios 6](https://img.shields.io/badge/lsgif_for_ios_6-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif)
 
-*get gifs on your lockscreen with this .deb theme… (requires winterboard)*
+*get gifs on your lock screen with this .deb theme… (requires winterboard)*
 
 ## currently learning
 
