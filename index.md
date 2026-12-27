@@ -29,9 +29,10 @@ legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on 
 
 ## platforms
 
-[![github](https://img.shields.io/badge/github-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://xanxyze.github.io/platforms)
-[![routinehub](https://img.shields.io/badge/routinehub-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://xanxyze.github.io/platforms)
-[![tiktok](https://img.shields.io/badge/tiktok-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tiktok&logoColor=white)](https://xanxyze.github.io/platforms)
+[![github](https://img.shields.io/badge/github-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://github.com/xanxyze)
+[![routinehub](https://img.shields.io/badge/routinehub-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://routinehub.co/user/xanxyze)
+[![tiktok](https://img.shields.io/badge/tiktok-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tiktok&logoColor=white)](https://www.tiktok.com/@xanxyze)
+[![reddit](https://img.shields.io/badge/reddit-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=reddit&logoColor=white)](https://www.reddit.com/user/xanxyze)
 
 <p align="center">
   <strong>@xanxyze</strong><br>
