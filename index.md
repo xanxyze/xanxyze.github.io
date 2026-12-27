@@ -4,19 +4,19 @@ legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on 
 # projects
 
 <sub>#1</sub>
-<sub>legacy ios</sub>
+<sub>legacy ios //</sub>
 [![lsgif for ios 6](https://img.shields.io/badge/lsgif_for_ios_6-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif)
 
 *get gifs on your lock screen with this .deb theme… (requires winterboard)*
 
 <sub>#2</sub>
-<sub>shortcuts</sub>
+<sub>shortcuts //</sub>
 [![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://routinehub.co/shortcut/20453/)
 
 *get gifs on your lock screen with this .deb theme… (requires winterboard)*
 
 <sub>#3</sub>
-<sub>shortcuts</sub>
+<sub>shortcuts //</sub>
 [![askgpt](https://img.shields.io/badge/askgpt-FFB6C1?style=for-the-badge&labelColor=FF1493)](https://routinehub.co/shortcut/20473/)
 
 *get gifs on your lock screen with this .deb theme… (requires winterboard)*
