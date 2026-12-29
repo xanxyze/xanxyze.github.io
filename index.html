@@ -535,5 +535,30 @@
       onScroll();
     })();
   </script>
+  <script>
+    (function () {
+      var tapCount = 0;
+
+      document.addEventListener("click", function (event) {
+        var firstH3 = document.querySelector("h3");
+        if (!firstH3 || !firstH3.contains(event.target)) return;
+
+        tapCount++;
+        var existing = firstH3.querySelector(":scope > sub.meow");
+
+        if (tapCount % 4 === 1) {
+          if (!existing) {
+            var sub = document.createElement("sub");
+            sub.className = "meow";
+            sub.textContent = "meow!";
+            sub.style.color = "#ff0000";
+            firstH3.insertBefore(sub, firstH3.firstChild);
+          }
+        } else if (tapCount % 4 === 0) {
+          if (existing) existing.remove();
+        }
+      }, false);
+    })();
+  </script>
 </body>
 </html>
